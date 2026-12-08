@@ -13,6 +13,7 @@
 [core]
   excludesfile = ~/dotfiles/.gitignore
   editor = vim
+	pager = delta
 [push]
   default = simple
 [alias]
@@ -45,3 +46,8 @@
   rebase = false
 [init]
   defaultBranch = main
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	line-numbers = true

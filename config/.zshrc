@@ -179,7 +179,7 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # mise (must come after nvm / bun PATH exports above)
 eval "$(mise activate zsh)"
 
-# zj
+# fj
 eval "$(fj init zsh)"
 export FJ_CD_OVERRIDE=1
 export LANG=en_US.UTF-8

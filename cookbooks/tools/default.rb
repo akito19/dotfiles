@@ -8,6 +8,8 @@ when 'arch'
 else
   package 'peco'
   package 'ghq'
+  package 'lazygit'
+  package 'git-delta'
 end
 
 ln '.peco'
